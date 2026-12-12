@@ -1,6 +1,9 @@
 # Changelog
 
-## 3.3 .NET 10
+## 3.3 .NET 10 & Bugfixing
+
+### 3.3.0
+- #1025 docs: clarify MTU and characteristic write payload limits (fixes #966)
 
 ### 3.3.0-beta.4
 - #1015 Support API level 33 overrides for memory save characteristic values
@@ -27,6 +30,10 @@
 
 ## 3.2 .NET 9 & Bugfixing
 
+### 3.2.1
+- #995 Backport PR #994: ConnectParameters.CheckIsLeDeviceType (fixes #877)
+- #998 Update to latest .NET 9 SDK version
+
 ### 3.2.0
 - No functional changes wrt beta.2
 
@@ -44,6 +51,9 @@
 
 
 ## 3.1 .NET 8 & Gemeric Windows Implementation
+
+### 3.1.1
+- #1000 Backport PR #994: ConnectParameters.CheckIsLeDeviceType (fixes #877)
 
 ### 3.1.0
 - #844 Fix Device.UpdateRssiAsync on Windows (fixes #810)
